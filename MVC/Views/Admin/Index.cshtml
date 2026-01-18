@@ -1,0 +1,246 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+    Layout = "/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h1>Manage Book</h1>
+<br>
+
+<div id="notification"></div>
+
+<button class="btn btn-primary btnopenwin">Add Book</button>
+<button class="btn btn-primary btntotalfine">Fine Collection</button>
+
+<br><br>
+
+
+<div id="bookgrid"></div>
+<br>
+
+<div id="finewin" style="display: none;">
+    <strong>Total Fine Collection : </strong> <span id="fine"></span>
+</div>
+
+<div id="bookwin" style="display: none;">
+    <form id="addbookform">
+
+        <input type="hidden" id="c_book_id" value="0">
+
+        <input name="c_book_name" id="c_book_name" placeholder="Enter book name">
+        <span class="text-danger err" data-valmsg-for="c_book_name"></span>
+        <br><br>
+
+        <input name="c_author" id="c_author" placeholder="Enter author">
+        <span class="text-danger err" data-valmsg-for="c_author"></span>
+        <br><br>
+
+        <input name="c_category" id="c_category" placeholder="Enter category">
+        <span class="text-danger err" data-valmsg-for="c_category"></span>
+        <br><br>
+
+        <input name="c_quantity" id="c_quantity" placeholder="Enter quantity">
+        <span class="text-danger err" data-valmsg-for="c_quantity"></span>
+        <br><br>
+
+        <button type="submit" class="btn btn-success btnadd" style="width: 100%;">Add</button>
+    </form>
+</div>
+
+@section Scripts {
+    <script>
+
+        var bookwin;
+
+        var finewin;
+
+        $(document).ready(function () {
+
+            $("#notification").kendoNotification({
+                position: {
+                    top: 30,
+                    right: 30
+                }
+            });
+
+            bookwin = $("#bookwin").kendoWindow({
+                title: "Book details",
+                modal: true,
+                width: 400
+            }).data("kendoWindow");
+
+            finewin = $("#finewin").kendoWindow({
+                title: "Fine Detail",
+                modal: true,
+                width: 200
+            }).data("kendoWindow");
+
+            $("#c_book_name").kendoTextBox();
+            $("#c_author").kendoTextBox();
+            $("#c_category").kendoTextBox();
+            $("#c_quantity").kendoNumericTextBox();
+
+            $("#bookgrid").kendoGrid({
+                dataSource: {
+                    transport: {
+                        read: {
+                            url: "/Admin/GetAllBooks",
+                            dataType: "json"
+                        }
+                    },
+                    schema: {
+                        data: "data",
+                        total: "total"
+                    },
+                    pageSize: 3
+                },
+                sortable: true,
+                filterable: true,
+                pageable: true,
+                toolbar: ["pdf", "search"],
+                pdf: {
+                    allPages: true,
+                    fileName: "Report.pdf",
+                    paperSize: "A4",
+                    margin: { top: "2cm", left: "1cm", right: "1cm", bottom: "2cm" },
+                    landscape: true,
+                    repeatHeaders: true,
+                    scale: 0.8
+                },
+                columns: [
+                    { field: "c_book_id", title: "book_id" },
+                    { field: "c_book_name", title: "book_name" },
+                    { field: "c_author", title: "author" },
+                    { field: "c_category", title: "category" },
+                    { field: "c_quantity", title: "quantity" },
+                    { field: "c_availableqty", title: "availableqty" },
+                    {
+                        title: "Action",
+                        width: 200,
+                        template: `
+                                    <button data-id="#= c_book_id #" class="btn btn-success btnupdate">Update</button>
+                                    <button data-id="#= c_book_id #" class="btn btn-danger btndelete">Delete</button>
+                                    `
+                    }
+                ]
+            });
+        });
+
+        $(document).on("click", ".btnopenwin", function () {
+            $("#addbookform")[0].reset();
+            $("#c_book_id").val(0);
+            $(".btnadd").text("Add");
+
+            bookwin.center().open();
+        });
+
+        $(document).on("click", ".btntotalfine", function () {
+
+            $.ajax({
+                url: "/Admin/TotalFine",
+                type: "GET",
+                success: function (res) {
+
+                    if (res.success) {
+                        $("#fine").text(res.totalFine);
+                        finewin.center().open();
+                    }
+                }
+            })
+        });
+
+        $(document).on("click", ".btndelete", function () {
+            var bookid = $(this).data("id");
+
+            if (!confirm("Are you sure want to delete book?")) {
+                return;
+            }
+
+            $.ajax({
+                url: "/Admin/DeleteBook",
+                type: "POST",
+                data: { bookid: bookid },
+                success: function (res) {
+
+                    if (res.success) {
+                        $("#notification").data("kendoNotification").show(res.message, "success");
+                        $("#bookgrid").data("kendoGrid").dataSource.read();
+                    }
+                    else {
+                        $("#notification").data("kendoNotification").show(res.message, "error");
+                    }
+                }
+            });
+        });
+
+        $(document).on("click", ".btnupdate", function () {
+            $(".err").text("");
+
+            var bookid = $(this).data("id");
+
+            var grid = $("#bookgrid").data("kendoGrid");
+
+            var griditem = grid.dataSource.data().find(e => e.c_book_id == bookid);
+
+            $("#c_book_id").val(griditem.c_book_id);
+
+            $("#c_book_name").data("kendoTextBox").value(griditem.c_book_name);
+
+            $("#c_author").data("kendoTextBox").value(griditem.c_author);
+
+            $("#c_category").data("kendoTextBox").value(griditem.c_category);
+
+            $("#c_quantity").data("kendoNumericTextBox").value(griditem.c_quantity);
+
+            $(".btnadd").text("Update");
+
+            bookwin.center().open();
+        });
+
+        $("#addbookform").submit(function (e) {
+            e.preventDefault();
+
+            $(".err").text("");
+
+            var formData = new FormData(this);
+
+            var bookid = $("#c_book_id").val();
+
+            var url;
+
+            if (bookid == 0) {
+                url = "/Admin/AddBook";
+            }
+            else {
+                url = "/Admin/UpdateBookDetails";
+                formData.append("c_book_id", bookid);
+            }
+
+            $.ajax({
+                url: url,
+                type: "POST",
+                data: formData,
+                contentType: false,
+                processData: false,
+                success: function (res) {
+
+                    if (res.success) {
+                        $("#notification").data("kendoNotification").show(res.message, "success");
+                        $("#bookgrid").data("kendoGrid").dataSource.read();
+                        bookwin.close();
+                        $("#addbookform")[0].reset();
+                    }
+                    else {
+                        $("#notification").data("kendoNotification").show(res.message, "error");
+                    }
+
+                    if (res.errors) {
+                        $.each(res.errors, function (field, msg) {
+                            $("[data-valmsg-for='" + field + "']").text(msg);
+                        });
+                    }
+                }
+            });
+        });
+
+    </script>
+}

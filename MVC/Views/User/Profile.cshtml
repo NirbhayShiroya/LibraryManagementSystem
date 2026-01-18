@@ -1,0 +1,271 @@
+﻿@model UserModel
+@{
+    ViewData["Title"] = "Home Page";
+    Layout = "/Views/Shared/_UserLayout.cshtml";
+}
+
+<style>
+    table,
+    tr,
+    td,
+    th {
+        border: black solid 1px;
+        padding: 5px;
+    }
+</style>
+
+<div id="notification"></div>
+
+<center>
+
+    <h1>Profile</h1>
+
+
+    <form id="profileform" enctype="multipart/form-data">
+        <table>
+            <tr>
+                <th>Name : </th>
+                <td>
+                    <input id="c_name" name="c_name" placeholder="Enter name" value="@Model.c_name">
+                    <span class="text-danger err" data-valmsg-for="c_name"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <th>Email : </th>
+                <td>
+                    <input id="c_email" name="c_email" value="@Model.c_email" readonly>
+                    <span class="text-danger err" data-valmsg-for="c_email"></span>
+                </td>
+            </tr>
+
+            <input type="hidden" id="c_password" name="c_password" value="@Model.c_password">
+
+            <input type="hidden" id="c_confirm_password" name="c_confirm_password" value="@Model.c_password">
+
+            <tr>
+                <th>Gender : </th>
+                <td>
+                    <div id="c_gender" name="c_gender"></div>
+                    <input type="hidden" name="c_gender" id="">
+                    <span class="text-danger err" data-valmsg-for="c_gender"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <th>Mobile : </th>
+                <td>
+                    <input id="c_mobile" name="c_mobile" placeholder="Enter mobile" value="@Model.c_mobile">
+                    <span class="text-danger err" data-valmsg-for="c_mobile"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <th>Department : </th>
+                <td>
+                    <input id="c_department" name="c_department" placeholder="Enter department"
+                        value="@Model.c_department">
+                    <span class="text-danger err" data-valmsg-for="c_department"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <th>State : </th>
+                <td>
+                    <input id="c_state" name="c_state">
+                    <span class="text-danger err" data-valmsg-for="c_state"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <th>City : </th>
+                <td>
+                    <input id="c_city" name="c_city">
+                    <span class="text-danger err" data-valmsg-for="c_city"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <th>Hobby : </th>
+                <td>
+                    <select name="c_hobby" id="c_hobby" multiple="multiple"></select>
+                    <span class="text-danger err" data-valmsg-for="c_hobby"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <th>Image : </th>
+                <td>
+                    <input type="file" id="c_image_form" name="c_image_form">
+                    <span class="text-danger err" data-valmsg-for="c_image_form"></span>
+                    <br>
+                    <img src="@Url.Content("~/ProfileImage/" + Model.c_image)" alt="No image"
+                        style="width: 100px; height: 100px;">
+                </td>
+            </tr>
+
+            <tr>
+                <th>Terms : </th>
+                <td>
+                    <input type="checkbox" name="c_terms" id="c_terms" value="true"> Terms and Conditions
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <button type="submit" class="btn btn-success" style="width: 100%;">Update</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</center>
+
+@section Scripts {
+    <script>
+
+        $(document).ready(function () {
+
+            $("#notification").kendoNotification({
+                position: {
+                    top: 30,
+                    right: 30
+                }
+            });
+
+
+            $("#c_name").kendoTextBox();
+            $("#c_email").kendoTextBox();
+            $("#c_gender").kendoRadioGroup({
+                items: [
+                    { label: "Male", value: "Male" },
+                    { label: "Female", value: "Female" }
+                ],
+                layout: "horizontal"
+            });
+
+            $("#c_gender").data("kendoRadioGroup").value("@Model.c_gender");
+
+            $("#c_mobile").kendoTextBox();
+            $("#c_department").kendoTextBox();
+
+            var state = [
+                { sid: 1, sname: "Gujarat" },
+                { sid: 2, sname: "Maharatra" },
+                { sid: 3, sname: "Rajasthan" }
+            ]
+
+            var city = [
+                { cid: 1, sid: 1, cname: "Surat" },
+                { cid: 2, sid: 1, cname: "Vadodara" },
+                { cid: 3, sid: 2, cname: "Mumbai" },
+                { cid: 4, sid: 2, cname: "Pune" },
+                { cid: 5, sid: 3, cname: "Jaipur" },
+                { cid: 6, sid: 3, cname: "Udaipur" }
+            ]
+
+            $("#c_state").kendoComboBox({
+                placeholder: "Select state",
+                dataSource: state,
+                dataTextField: "sname",
+                dataValueField: "sid",
+                change: function () {
+                    var stateid = this.value();
+
+                    var filtercity = city.filter(e => e.sid == stateid);
+
+                    var citycombo = $("#c_city").data("kendoComboBox");
+
+                    citycombo.dataSource.data(filtercity);
+
+                    citycombo.value("");
+                }
+            });
+
+            $("#c_state").data("kendoComboBox").value("@Model.c_state");
+
+            $("#c_city").kendoComboBox({
+                placeholder: "Select city",
+                dataSource: [],
+                dataTextField: "cname",
+                dataValueField: "cid"
+            });
+
+            var stateid = @Model.c_state;
+
+            var filtercity = city.filter(e => e.sid == stateid);
+
+            var citycombo = $("#c_city").data("kendoComboBox");
+
+            citycombo.dataSource.data(filtercity);
+
+            citycombo.value("@Model.c_city");
+
+
+            $("#c_hobby").kendoMultiSelect({
+                placeholder: "Select hobby",
+                dataSource: [
+                    { text: "Traveling", value: "Traveling" },
+                    { text: "Sports", value: "Sports" },
+                    { text: "Reading", value: "Reading" }
+                ],
+                dataTextField: "text",
+                dataValueField: "value"
+            });
+
+            var hobby = "@Model.c_hobby".split(",");
+            $("#c_hobby").data("kendoMultiSelect").value(hobby);
+
+            $("#c_image_form").kendoUpload({
+                multiple: false
+            });
+
+            $("#c_terms").prop("checked",@Model.c_terms.ToString().ToLower());
+        });
+
+        $("#profileform").submit(function (e) {
+
+            e.preventDefault();
+
+            $(".err").text("");
+
+            var terms = $("#c_terms").is(":checked") ? true : false;
+
+            var formData = new FormData(this);
+
+            var gender = $("#c_gender").data("kendoRadioGroup").value();
+
+            formData.append("c_gender", gender);
+
+            formData.append("c_terms", terms);
+
+            $.ajax({
+                url: "/User/Profile",
+                type: "POST",
+                data: formData,
+                contentType: false,
+                processData: false,
+                success: function (res) {
+
+                    if (res.success) {
+                        $("#notification").data("kendoNotification").show(res.message, "success");
+
+                        setTimeout(function () {
+                            window.location = "/User/Profile";
+                        }, 1000);
+                    }
+                    else {
+                        $("#notification").data("kendoNotification").show(res.message, "error");
+                    }
+
+                    if (res.errors) {
+                        $.each(res.errors, function (field, msg) {
+                            $("[data-valmsg-for='" + field + "']").text(msg);
+                        });
+                    }
+                }
+            })
+
+        });
+    </script>
+
+}

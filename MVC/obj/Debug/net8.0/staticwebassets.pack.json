@@ -1,0 +1,425 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\MVC.bundle.scp.css",
+      "PackagePath": "staticwebassets\\MVC.bundle.scp.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\053fd523-f2a9-4bb8-bf01-8de64236fb05.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\053fd523-f2a9-4bb8-bf01-8de64236fb05.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\0848960d-cb53-44e6-94a2-a8444ae374bf.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\0848960d-cb53-44e6-94a2-a8444ae374bf.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\086cc643-8895-4d93-8823-25ab58fdb47f.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\086cc643-8895-4d93-8823-25ab58fdb47f.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\1287dded-0575-4865-aec0-fbdfa095bcc7.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\1287dded-0575-4865-aec0-fbdfa095bcc7.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\166fd796-1870-4c31-a7d0-8bbcaab0f049.pdf",
+      "PackagePath": "staticwebassets\\ProfileImage\\166fd796-1870-4c31-a7d0-8bbcaab0f049.pdf"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\20378d26-c904-4f71-9e02-08f9d3325efe.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\20378d26-c904-4f71-9e02-08f9d3325efe.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\34548824-a406-4b90-8cac-287cd9e88a61.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\34548824-a406-4b90-8cac-287cd9e88a61.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\431563ec-0fde-4995-a8e1-49a23e9dc943.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\431563ec-0fde-4995-a8e1-49a23e9dc943.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\46daab76-dead-40b8-9bb2-4960117f0b53.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\46daab76-dead-40b8-9bb2-4960117f0b53.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\4e2b2273-d7a7-42b6-aaff-dc10b7e98040.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\4e2b2273-d7a7-42b6-aaff-dc10b7e98040.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\5048df46-e538-4dc8-a2ec-c69fac3c3151.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\5048df46-e538-4dc8-a2ec-c69fac3c3151.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\564a8d57-30dd-49b9-acbc-4451e2901ecc.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\564a8d57-30dd-49b9-acbc-4451e2901ecc.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\60340722-e867-490a-9096-157d44d3af31.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\60340722-e867-490a-9096-157d44d3af31.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\60c3ff99-325c-4105-bc0d-88b5ab2e9ae3.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\60c3ff99-325c-4105-bc0d-88b5ab2e9ae3.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\6a734bf2-9942-4c33-8819-523b2129fca2.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\6a734bf2-9942-4c33-8819-523b2129fca2.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\7164d1ec-b2b9-4d85-97fd-c320503a540b.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\7164d1ec-b2b9-4d85-97fd-c320503a540b.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\7f104e09-90d7-4e13-b6dd-a798c581e14b.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\7f104e09-90d7-4e13-b6dd-a798c581e14b.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\87d81abc-c06b-40a0-ba95-68d40001c97b.jpg",
+      "PackagePath": "staticwebassets\\ProfileImage\\87d81abc-c06b-40a0-ba95-68d40001c97b.jpg"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\8e14fddd-8f89-4101-aba3-5638e3677ba1.jpeg",
+      "PackagePath": "staticwebassets\\ProfileImage\\8e14fddd-8f89-4101-aba3-5638e3677ba1.jpeg"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\8f24d619-98e4-4fd3-9f2f-a26645528aa7.pdf",
+      "PackagePath": "staticwebassets\\ProfileImage\\8f24d619-98e4-4fd3-9f2f-a26645528aa7.pdf"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\91671d02-c35d-4583-94a4-b5922d20db91.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\91671d02-c35d-4583-94a4-b5922d20db91.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\94aa5128-c17c-492a-9873-571cf74ecf7b.jpg",
+      "PackagePath": "staticwebassets\\ProfileImage\\94aa5128-c17c-492a-9873-571cf74ecf7b.jpg"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\96f9f25f-4b4d-48f4-8247-773468837e47.jpg",
+      "PackagePath": "staticwebassets\\ProfileImage\\96f9f25f-4b4d-48f4-8247-773468837e47.jpg"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\996b13ce-7606-490f-b2b3-f73ae012c5ef.jpg",
+      "PackagePath": "staticwebassets\\ProfileImage\\996b13ce-7606-490f-b2b3-f73ae012c5ef.jpg"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\9a5e4214-2e91-4f89-aa89-dd30db7635e9.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\9a5e4214-2e91-4f89-aa89-dd30db7635e9.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\c2b31468-3e96-41b8-980c-ccef849c55d5.jpg",
+      "PackagePath": "staticwebassets\\ProfileImage\\c2b31468-3e96-41b8-980c-ccef849c55d5.jpg"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\c5560521-df18-4702-b7cc-e123670463b9.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\c5560521-df18-4702-b7cc-e123670463b9.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\d499de76-e540-40e0-9b3d-2963daac87fd.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\d499de76-e540-40e0-9b3d-2963daac87fd.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\d77ca6a8-f5cf-45ef-8fdd-a56c01ade24f.jpeg",
+      "PackagePath": "staticwebassets\\ProfileImage\\d77ca6a8-f5cf-45ef-8fdd-a56c01ade24f.jpeg"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\d9eff1f7-b663-4e25-a974-16b926873663.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\d9eff1f7-b663-4e25-a974-16b926873663.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\deb08e82-2aa4-479b-9978-4d744269d9a5.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\deb08e82-2aa4-479b-9978-4d744269d9a5.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\e16c08cf-0f03-4c91-a651-1e92d8aa1bc3.jpg",
+      "PackagePath": "staticwebassets\\ProfileImage\\e16c08cf-0f03-4c91-a651-1e92d8aa1bc3.jpg"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\e8fd6a14-c060-4606-8b55-f6e8096e6b09.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\e8fd6a14-c060-4606-8b55-f6e8096e6b09.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\ebeec2af-7380-4546-b475-598cfbbacc79.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\ebeec2af-7380-4546-b475-598cfbbacc79.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\eedbf66e-d340-4592-b492-1b06d74349a1.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\eedbf66e-d340-4592-b492-1b06d74349a1.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\ProfileImage\\fb67ce12-0465-499b-9acc-2d796353d84d.png",
+      "PackagePath": "staticwebassets\\ProfileImage\\fb67ce12-0465-499b-9acc-2d796353d84d.png"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\Swel\\sweetalert2.min.css",
+      "PackagePath": "staticwebassets\\lib\\Swel\\sweetalert2.min.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\Swel\\sweetalert2.min.js",
+      "PackagePath": "staticwebassets\\lib\\Swel\\sweetalert2.min.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\kendo\\kendo.all.min.js",
+      "PackagePath": "staticwebassets\\lib\\kendo\\kendo.all.min.js"
+    },
+    {
+      "Id": "E:\\casepoint\\C#\\Kendo\\MVC\\LibraryManagementSystem\\MVC\\wwwroot\\lib\\kendo\\kendo.default-v2.min.css",
+      "PackagePath": "staticwebassets\\lib\\kendo\\kendo.default-v2.min.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MVC.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.MVC.props",
+      "PackagePath": "build\\MVC.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.MVC.props",
+      "PackagePath": "buildMultiTargeting\\MVC.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.MVC.props",
+      "PackagePath": "buildTransitive\\MVC.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

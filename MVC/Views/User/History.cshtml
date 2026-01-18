@@ -1,0 +1,165 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+    Layout = "/Views/Shared/_UserLayout.cshtml";
+}
+
+<h1>Book History</h1>
+<br>
+
+<div id="notification"></div>
+
+<div id="bookgrid"></div>
+<br>
+
+<div id="bookwin" style="display: none;">
+    <strong>Your current fine is : </strong><span id="fine"></span>
+</div>
+
+@section Scripts {
+    <script>
+
+        var bookwin;
+
+        $(document).ready(function () {
+
+            $("#notification").kendoNotification({
+                position: {
+                    top: 30,
+                    right: 30
+                }
+            });
+
+            bookwin = $("#bookwin").kendoWindow({
+                title: "Fine details",
+                modal: true,
+                width: 200
+            }).data("kendoWindow");
+
+            $("#c_due_date").kendoDatePicker({
+                format: "yyyy-MM-dd"
+            });
+
+            $("#bookgrid").kendoGrid({
+                dataSource: {
+                    transport: {
+                        read: {
+                            url: "/User/GetAllIssueBookById",
+                            dataType: "json"
+                        }
+                    },
+                    schema: {
+                        data: "data",
+                        total: "total"
+                    },
+                    pageSize: 3
+                },
+                sortable: true,
+                filterable: true,
+                pageable: true,
+                toolbar: ["pdf", "search"],
+                columns: [
+                    { field: "c_issue_id", title: "issue_id" },
+                    { field: "c_book_name", title: "book_name" },
+                    {
+                        field: "c_issue_date",
+                        title: "issue_date",
+                        template: `#= kendo.toString(kendo.parseDate(c_issue_date),"yyyy-MM-dd") #`
+                    },
+                    {
+                        field: "c_due_date",
+                        title: "due_date",
+                        template: `#= kendo.toString(kendo.parseDate(c_due_date),"yyyy-MM-dd") #`
+                    },
+                    { field: "c_status", title: "status" },
+                    {
+                        title: "Action",
+                        template: `
+                                    # if(c_status && c_status.trim().toLowerCase() === "return"){ #
+                                    
+                                        <button class="btn btn-success" disabled>Return</button>
+                                    
+                                    # }else{ #
+
+                                        <button data-id="#= c_issue_id #" class="btn btn-success btnreturn">Return</button>
+                                    
+                                    # } #
+                                    
+
+                                    # if (c_status && c_status.trim().toLowerCase() === "issue") { #
+                                        <button class="btn btn-danger" disabled>
+                                            Fine
+                                        </button>
+                                    # } else { #
+                                        <button data-id="#= c_issue_id #" class="btn btn-danger btnfine">
+                                            Fine
+                                        </button>
+                                    # } #
+                                    `
+                    }
+                ]
+            });
+        });
+
+        $(document).on("click",".btnfine",function(){
+
+             var issueid = $(this).data("id");
+
+            $.ajax({
+                url: "/User/GetFineByIssueId",
+                type: "POST",
+                data: {issueid : issueid},
+                success: function (res) {
+
+                    if (res.success) {
+                        
+                        $("#fine").text(res.fine);
+
+                        bookwin.center().open();
+                    }
+                }
+            });
+
+        });
+
+        $(document).on("click", ".btnreturn", function () {
+
+            if(!confirm("Are you sure want to return book")){
+                return;
+            }
+
+            var c_issue_id = $(this).data("id");
+
+            var grid = $("#bookgrid").data("kendoGrid");
+
+            var griditem = grid.dataSource.data().find(e => e.c_issue_id == c_issue_id);
+
+            var issueid = griditem.c_issue_id;
+            var duedate = griditem.c_due_date;
+
+
+            var model={
+                c_issue_id : issueid,
+                c_due_date : duedate
+            }
+
+            $.ajax({
+                url: "/User/ReturnBook",
+                type: "POST",
+                data: model,
+                success: function (res) {
+
+                    if (res.success) {
+                        $("#notification").data("kendoNotification").show(res.message, "success");
+                        $("#bookgrid").data("kendoGrid").dataSource.read();
+                    }
+                    else {
+                        $("#notification").data("kendoNotification").show(res.message, "error");
+                    }
+
+                }
+            });
+        });
+
+
+    </script>
+}

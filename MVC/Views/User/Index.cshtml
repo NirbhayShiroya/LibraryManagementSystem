@@ -1,0 +1,144 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+    Layout = "/Views/Shared/_UserLayout.cshtml";
+}
+
+<h1>Welcome : @Context.Session.GetString("uemail")</h1>
+
+<h1>Available Books</h1>
+<br>
+
+<div id="notification"></div>
+
+
+<div id="bookgrid"></div>
+<br>
+
+<div id="bookwin" style="display: none;">
+    <form id="addbookform">
+
+        <input type="date" name="c_due_date" id="c_due_date" placeholder="Enter due date">
+        <span class="text-danger err" data-valmsg-for="c_due_date"></span>
+        <br><br>
+
+        <button type="submit" class="btn btn-success btnadd" style="width: 100%;">Book</button>
+    </form>
+</div>
+
+@section Scripts {
+    <script>
+
+        var bookwin;
+
+        $(document).ready(function () {
+
+            $("#notification").kendoNotification({
+                position: {
+                    top: 30,
+                    right: 30
+                }
+            });
+
+            bookwin = $("#bookwin").kendoWindow({
+                title: "Book details",
+                modal: true,
+                width: 400
+            }).data("kendoWindow");
+
+            $("#c_due_date").kendoDatePicker({
+                format:"yyyy-MM-dd",
+                min: new Date()
+            });
+
+            $("#bookgrid").kendoGrid({
+                dataSource: {
+                    transport: {
+                        read: {
+                            url: "/Admin/GetAllBooks",
+                            dataType: "json"
+                        }
+                    },
+                    schema: {
+                        data: "data",
+                        total: "total"
+                    },
+                    pageSize: 3
+                },
+                sortable: true,
+                filterable: true,
+                pageable: true,
+                toolbar: ["pdf", "search"],
+                @* selectable: "multiple, row", *@
+                columns: [
+                    @* {selectable: true}, *@
+                    { field: "c_book_id", title: "book_id" },
+                    { field: "c_book_name", title: "book_name" },
+                    { field: "c_author", title: "author" },
+                    { field: "c_category", title: "category" },
+                    { field: "c_quantity", title: "quantity" },
+                    { field: "c_availableqty", title: "availableqty" },
+                    {
+                        title: "Action",
+                        template: `
+                                <button data-id="#= c_book_id #" class="btn btn-success btnopenwin">Book</button>
+                                `
+                    }
+                ]
+            });
+        });
+
+        $(document).on("click", ".btnopenwin", function () {
+
+            var bookid = $(this).data("id");
+
+            $("#addbookform").data("bookid",bookid);
+
+            bookwin.center().open();
+        });
+
+
+        $("#addbookform").submit(function (e) {
+            e.preventDefault();
+
+            $(".err").text("");
+
+            var bookid = $(this).data("bookid");
+
+            @* var grid = $("#bookgrid").data("kendoGrid");
+
+            var griditem = grid.dataSource.data().find(e => e.c_book_id == bookid); *@
+
+            var formData = new FormData(this);
+
+            formData.append("c_book_id",bookid);
+
+            $.ajax({
+                url: "/User/IssueBook",
+                type: "POST",
+                data: formData,
+                contentType: false,
+                processData: false,
+                success: function (res) {
+
+                    if (res.success) {
+                        $("#notification").data("kendoNotification").show(res.message, "success");
+                        $("#bookgrid").data("kendoGrid").dataSource.read();
+                        bookwin.close();
+                        $("#addbookform")[0].reset();
+                    }
+                    else {
+                        $("#notification").data("kendoNotification").show(res.message, "error");
+                        $("#addbookform")[0].reset();
+                    }
+
+                    if (res.errors) {
+                        $.each(res.errors, function (field, msg) {
+                            $("[data-valmsg-for='" + field + "']").text(msg);
+                        });
+                    }
+                }
+            });
+        });
+
+    </script>
+}

@@ -1,0 +1,86 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+<div id="notification"></div>
+
+<div class="container p-4 w-50" style="border: solid black 1px; border-radius: 10px; margin-top: 100px;">
+
+<h1 style="text-align: center;">Login</h1>
+<br>
+
+<form id="loginform">
+
+    <input id="c_email" name="c_email" placeholder="Enter email">
+    <span class="text-danger err" data-valmsg-for="c_email"></span>
+    <br><br>
+
+    <input type="password" id="c_password" name="c_password" placeholder="Enter password">
+    <span class="text-danger err" data-valmsg-for="c_password"></span>
+    <br><br>
+
+    <button type="submit" class="btn btn-success" style="width: 100%;">Login</button>
+
+</form>
+</div>
+
+@section Scripts {
+    <script>
+
+        $(document).ready(function () {
+
+            $("#notification").kendoNotification({
+                position: {
+                    top: 30,
+                    right: 30
+                }
+            });
+
+            $("#c_email").kendoTextBox();
+            $("#c_password").kendoTextBox();
+
+        });
+
+        $("#loginform").submit(function (e) {
+
+            e.preventDefault();
+
+            $(".err").text("");
+
+            var formData = new FormData(this);
+
+            $.ajax({
+                url: "/Home/Login",
+                type: "POST",
+                data: formData,
+                contentType: false,
+                processData: false,
+                success: function (res) {
+
+                    if (res.success) {
+                        $("#notification").data("kendoNotification").show(res.message, "success");
+
+                        setTimeout(function () {
+                            window.location = res.url;
+                        }, 2000);
+
+
+                        $("#loginform")[0].reset();
+                    }
+                    else {
+                        $("#notification").data("kendoNotification").show(res.message, "error");
+                    }
+
+                    if (res.errors) {
+                        $.each(res.errors, function (field, msg) {
+                            $("[data-valmsg-for='" + field + "']").text(msg);
+                        });
+                    }
+                }
+            })
+
+        });
+    </script>
+
+}
